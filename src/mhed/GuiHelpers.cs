@@ -1,5 +1,5 @@
 ﻿/**
- * SPDX-FileCopyrightText: 2011-2025 EasyCoding Team
+ * SPDX-FileCopyrightText: 2011-2026 EasyCoding Team
  *
  * SPDX-License-Identifier: GPL-3.0-or-later
 */

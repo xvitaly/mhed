@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 
 #
-# SPDX-FileCopyrightText: 2011-2025 EasyCoding Team
+# SPDX-FileCopyrightText: 2011-2026 EasyCoding Team
 #
 # SPDX-License-Identifier: GPL-3.0-or-later
 #
@@ -45,7 +45,7 @@ master_doc = 'index'
 
 # General information about the project.
 project = 'Micro Hosts Editor'
-copyright = '2011-2025 EasyCoding Team. All rights reserved'
+copyright = '2011-2026 EasyCoding Team. All rights reserved'
 author = 'EasyCoding Team'
 
 # The version info for the project you're documenting, acts as replacement for
