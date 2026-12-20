@@ -36,10 +36,10 @@ popd
 
 echo Signing binaries...
 if [%CI_HASH%] == [] (
-    "%ProgramFiles(x86)%\GnuPG\bin\gpg.exe" --sign --detach-sign --default-key %GPGKEY% ..\src\mhed\bin\Release\mhed.exe
-    "%ProgramFiles(x86)%\GnuPG\bin\gpg.exe" --sign --detach-sign --default-key %GPGKEY% ..\src\mhed\bin\Release\mhlib.dll
-    "%ProgramFiles(x86)%\GnuPG\bin\gpg.exe" --sign --detach-sign --default-key %GPGKEY% ..\src\mhed\bin\Release\NLog.dll
-    "%ProgramFiles(x86)%\GnuPG\bin\gpg.exe" --sign --detach-sign --default-key %GPGKEY% ..\src\mhed\bin\Release\ru\mhed.resources.dll
+    "%ProgramFiles%\GnuPG\bin\gpg.exe" --sign --detach-sign --default-key %GPGKEY% ..\src\mhed\bin\Release\mhed.exe
+    "%ProgramFiles%\GnuPG\bin\gpg.exe" --sign --detach-sign --default-key %GPGKEY% ..\src\mhed\bin\Release\mhlib.dll
+    "%ProgramFiles%\GnuPG\bin\gpg.exe" --sign --detach-sign --default-key %GPGKEY% ..\src\mhed\bin\Release\NLog.dll
+    "%ProgramFiles%\GnuPG\bin\gpg.exe" --sign --detach-sign --default-key %GPGKEY% ..\src\mhed\bin\Release\ru\mhed.resources.dll
 )
 
 echo Compiling Installer...
@@ -50,8 +50,8 @@ echo Generating archive for non-Windows platforms...
 
 echo Signing built artifacts...
 if [%CI_HASH%] == [] (
-    "%ProgramFiles(x86)%\GnuPG\bin\gpg.exe" --sign --detach-sign --default-key %GPGKEY% results\%PREFIX%_setup.exe
-    "%ProgramFiles(x86)%\GnuPG\bin\gpg.exe" --sign --detach-sign --default-key %GPGKEY% results\%PREFIX%_other.zip
+    "%ProgramFiles%\GnuPG\bin\gpg.exe" --sign --detach-sign --default-key %GPGKEY% results\%PREFIX%_setup.exe
+    "%ProgramFiles%\GnuPG\bin\gpg.exe" --sign --detach-sign --default-key %GPGKEY% results\%PREFIX%_other.zip
 )
 
 echo Removing temporary files and directories...
