@@ -1,0 +1,220 @@
+#
+# SPDX-FileCopyrightText: 2011-2026 EasyCoding Team
+#
+# SPDX-License-Identifier: GPL-3.0-or-later
+#
+
+version = 1
+SPDX-PackageName = "mhed"
+SPDX-PackageSupplier = "EasyCoding Team"
+SPDX-PackageDownloadLocation = "https://github.com/xvitaly/mhed"
+
+[[annotations]]
+path = ".github/*.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2011-2026 EasyCoding Team"
+SPDX-License-Identifier = "GPL-3.0-or-later"
+
+[[annotations]]
+path = "assets/icons/copy.png"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2011 FatCow"
+SPDX-License-Identifier = "CC-BY-3.0"
+
+[[annotations]]
+path = "assets/icons/cut.png"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2011 FatCow"
+SPDX-License-Identifier = "CC-BY-3.0"
+
+[[annotations]]
+path = "assets/icons/delete.png"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2011-2026 EasyCoding Team"
+SPDX-License-Identifier = "GPL-3.0-or-later"
+
+[[annotations]]
+path = "assets/icons/greencircle.png"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2011-2026 EasyCoding Team"
+SPDX-License-Identifier = "GPL-3.0-or-later"
+
+[[annotations]]
+path = "assets/icons/paste.png"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2011 FatCow"
+SPDX-License-Identifier = "CC-BY-3.0"
+
+[[annotations]]
+path = "assets/icons/redcircle.png"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2011-2026 EasyCoding Team"
+SPDX-License-Identifier = "GPL-3.0-or-later"
+
+[[annotations]]
+path = "assets/icons/refresh.png"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2011 FatCow"
+SPDX-License-Identifier = "CC-BY-3.0"
+
+[[annotations]]
+path = "assets/icons/save.png"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2011 Everaldo Coelho"
+SPDX-License-Identifier = "LGPL-2.1-only"
+
+[[annotations]]
+path = "assets/icons/upd_av.png"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2011 Everaldo Coelho"
+SPDX-License-Identifier = "LGPL-2.1-only"
+
+[[annotations]]
+path = "assets/icons/upd_chk.png"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2011 FatCow"
+SPDX-License-Identifier = "CC-BY-3.0"
+
+[[annotations]]
+path = "assets/icons/upd_err.png"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2011 Designkindle"
+SPDX-License-Identifier = "CC-BY-SA-3.0"
+
+[[annotations]]
+path = "assets/icons/upd_nx.png"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2011 PixelMixer"
+SPDX-License-Identifier = "CC-BY-SA-3.0"
+
+[[annotations]]
+path = "assets/images/applogo.png"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2003 GNOME icon artists"
+SPDX-License-Identifier = "GPL-2.0-only"
+
+[[annotations]]
+path = "assets/templates/*.txt"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2011-2026 EasyCoding Team"
+SPDX-License-Identifier = "GPL-3.0-or-later"
+
+[[annotations]]
+path = "packaging/inno/locale/*/*.txt"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2011-2026 EasyCoding Team"
+SPDX-License-Identifier = "GPL-3.0-or-later"
+
+[[annotations]]
+path = "packaging/linux/*"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2011-2026 EasyCoding Team"
+SPDX-License-Identifier = "GPL-3.0-or-later"
+
+[[annotations]]
+path = "src/mhed/Properties/*"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2011-2026 EasyCoding Team"
+SPDX-License-Identifier = "GPL-3.0-or-later"
+
+[[annotations]]
+path = "src/mhed/*.config"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2011-2026 EasyCoding Team"
+SPDX-License-Identifier = "GPL-3.0-or-later"
+
+[[annotations]]
+path = "src/mhed/AppStrings.*"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2011-2026 EasyCoding Team"
+SPDX-License-Identifier = "GPL-3.0-or-later"
+
+[[annotations]]
+path = "src/mhed/DebugStrings.*"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2011-2026 EasyCoding Team"
+SPDX-License-Identifier = "GPL-3.0-or-later"
+
+[[annotations]]
+path = "src/mhed/FrmAbout.*"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2011-2026 EasyCoding Team"
+SPDX-License-Identifier = "GPL-3.0-or-later"
+
+[[annotations]]
+path = "src/mhed/FrmDnWrk.*"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2011-2026 EasyCoding Team"
+SPDX-License-Identifier = "GPL-3.0-or-later"
+
+[[annotations]]
+path = "src/mhed/FrmMhed.*"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2011-2026 EasyCoding Team"
+SPDX-License-Identifier = "GPL-3.0-or-later"
+
+[[annotations]]
+path = "src/mhed/FrmOptions.*"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2011-2026 EasyCoding Team"
+SPDX-License-Identifier = "GPL-3.0-or-later"
+
+[[annotations]]
+path = "src/mhed/FrmUpdate.*"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2011-2026 EasyCoding Team"
+SPDX-License-Identifier = "GPL-3.0-or-later"
+
+[[annotations]]
+path = "src/mhed/mhed.csproj"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2011-2026 EasyCoding Team"
+SPDX-License-Identifier = "GPL-3.0-or-later"
+
+[[annotations]]
+path = "src/mhed/mhed.ico"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2003 GNOME icon artists"
+SPDX-License-Identifier = "GPL-2.0-only"
+
+[[annotations]]
+path = "src/mhed/mhed.manifest"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2011-2026 EasyCoding Team"
+SPDX-License-Identifier = "GPL-3.0-or-later"
+
+[[annotations]]
+path = "src/mhlib/Properties/*"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2011-2026 EasyCoding Team"
+SPDX-License-Identifier = "GPL-3.0-or-later"
+
+[[annotations]]
+path = "src/mhlib/*.config"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2011-2026 EasyCoding Team"
+SPDX-License-Identifier = "GPL-3.0-or-later"
+
+[[annotations]]
+path = "src/mhlib/mhlib.csproj"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2011-2026 EasyCoding Team"
+SPDX-License-Identifier = "GPL-3.0-or-later"
+
+[[annotations]]
+path = "src/mhlib/DebugStrings.*"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2011-2026 EasyCoding Team"
+SPDX-License-Identifier = "GPL-3.0-or-later"
+
+[[annotations]]
+path = "README.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2011-2026 EasyCoding Team"
+SPDX-License-Identifier = "GPL-3.0-or-later"
+
+[[annotations]]
+path = "mhed.sln"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2011-2026 EasyCoding Team"
+SPDX-License-Identifier = "GPL-3.0-or-later"
