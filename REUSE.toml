@@ -64,25 +64,19 @@ SPDX-FileCopyrightText = "2011-2026 EasyCoding Team"
 SPDX-License-Identifier = "GPL-3.0-or-later"
 
 [[annotations]]
-path = ["src/mhed/Properties/*", "src/mhlib/Properties/*"]
+path = ["src/*/*.csproj", "src/*/*.config", "src/*/*.manifest", "*.sln"]
 precedence = "aggregate"
 SPDX-FileCopyrightText = "2011-2026 EasyCoding Team"
 SPDX-License-Identifier = "GPL-3.0-or-later"
 
 [[annotations]]
-path = ["src/mhed/AppStrings.*", "src/mhed/DebugStrings.*", "src/mhlib/DebugStrings.*"]
+path = ["src/*/Properties/*", "src/*/AppStrings.*", "src/*/DebugStrings.*"]
 precedence = "aggregate"
 SPDX-FileCopyrightText = "2011-2026 EasyCoding Team"
 SPDX-License-Identifier = "GPL-3.0-or-later"
 
 [[annotations]]
-path = ["src/mhed/FrmAbout.*", "src/mhed/FrmDnWrk.*", "src/mhed/FrmMhed.*", "src/mhed/FrmOptions.*", "src/mhed/FrmUpdate.*"]
-precedence = "aggregate"
-SPDX-FileCopyrightText = "2011-2026 EasyCoding Team"
-SPDX-License-Identifier = "GPL-3.0-or-later"
-
-[[annotations]]
-path = ["src/mhed/mhed.csproj", "src/mhed/*.config", "src/mhed/mhed.manifest", "src/mhlib/mhlib.csproj", "src/mhlib/*.config", "mhed.sln"]
+path = "src/mhed/Frm*.*"
 precedence = "aggregate"
 SPDX-FileCopyrightText = "2011-2026 EasyCoding Team"
 SPDX-License-Identifier = "GPL-3.0-or-later"
